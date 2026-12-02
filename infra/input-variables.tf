@@ -5,7 +5,7 @@ variable "resource-group-name" {
 
 variable "location" {
   type    = string
-  default = "swedencentral"
+  default = "switzerlandnorth"
 }
 
 variable "project_name" {
