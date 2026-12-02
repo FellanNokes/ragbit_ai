@@ -17,7 +17,7 @@ logfire.instrument_httpx()
 
 @app.get("/test")
 async def test():
-    return {"cool_master": "42"}
+    return {"cool_master": "69"}
 
 
 @app.post("/rag/query")
